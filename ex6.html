@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cake Shop Order</title>
+  <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+  <header>
+    <h1>CAKE SHOP</h1>
+    <div class="cakes">
+      <div class="cake"><img src="rainbow cake.png" alt="Rainbow Cake"><p>Rainbow Cake – Rs. 300</p></div>
+      <div class="cake"><img src="chocolate cake.png" alt="Chocolate Cake"><p>Chocolate Cake – Rs. 200</p></div>
+      <div class="cake"><img src="red velvet cake.png" alt="Red Velvet Cake"><p>Red Velvet Cake – Rs. 250</p></div>
+      <div class="cake"><img src="blackforest cake.png" alt="Black Forest Cake"><p>Black Forest Cake – Rs. 350</p></div>
+    </div>
+  </header>
+  <main>
+    <section class="order-form">
+      <h2>Order Cake</h2>
+      <form id="cakeForm">
+        <label>Rainbow Cake (Quantity)<input type="number" id="qtyRainbow" min="0" value="0"></label>
+        <label>Chocolate Cake (Quantity)<input type="number" id="qtyChocolate" min="0" value="0"></label>
+        <label>Red Velvet Cake (Quantity)<input type="number" id="qtyRedVelvet" min="0" value="0"></label>
+        <label>Black Forest Cake (Quantity)<input type="number" id="qtyBlackForest" min="0" value="0"></label>
+        <button type="button" id="btnCalculate">Place Order</button>
+      </form>
+      <div id="totalDisplay">Total Price: Rs. <span id="totalPrice">0</span></div>
+    </section>
+  </main>
+  <script src="ex6.js"></script>
+</body>
+</html>

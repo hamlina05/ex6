@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333;
+  background: #f9f9f9;
+}
+header {
+  background: #c0392b;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.cakes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.cake {
+  text-align: center;
+}
+.cake img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.order-form {
+  max-width: 400px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+.order-form h2 {
+  text-align: center;
+  color: #c0392b;
+}
+.order-form label {
+  display: block;
+  margin: 15px 0;
+  font-size: 16px;
+}
+.order-form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.order-form button {
+  width: 100%;
+  padding: 10px;
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.order-form button:hover {
+  background: #219150;
+}
+#totalDisplay {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 20px;
+}
